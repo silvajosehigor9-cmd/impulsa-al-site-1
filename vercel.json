@@ -1,0 +1,15 @@
+{
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "impulsa-al-site-1.vercel.app"
+        }
+      ],
+      "destination": "https://impulsaal.vercel.app/:path*",
+      "permanent": true
+    }
+  ]
+}
